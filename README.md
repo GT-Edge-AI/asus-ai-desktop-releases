@@ -6,6 +6,8 @@ Product page and PC picker: https://gtedge.ai/asus
 
 ## Downloads
 
+Latest version: ASUS AI Desktop 4.4.2, released Dec 14, 2026 ([release notes and files](https://github.com/GT-Edge-AI/asus-ai-desktop-releases/releases/tag/asus-ai-desktop-4.4.2)).
+
 Every version is published on the [Releases page](https://github.com/GT-Edge-AI/asus-ai-desktop-releases/releases) with release notes and SHA-256 checksums (SHA256SUMS-*.txt files).
 
 - Windows 11 on x64 (NVIDIA) and on Arm64 (ProArt RTX Spark): installer (.exe) or portable (.zip)
